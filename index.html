@@ -1,0 +1,293 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#070B16">
+  <meta name="description" content="Portfolio of Qurat-ul-Ain, a Flutter developer and Computer Science student.">
+  <title>Qurat-ul-Ain | Flutter Developer</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <div class="page-noise" aria-hidden="true"></div>
+  <header class="site-header" id="top">
+    <nav class="nav container" aria-label="Main navigation">
+      <a class="brand" href="#home" aria-label="Qurat-ul-Ain home">
+        <span class="brand-mark">Q</span>
+        <span>Qurat-ul-Ain</span>
+      </a>
+      <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <a class="nav-cta" href="#contact">Let’s connect <span aria-hidden="true">↗</span></a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero section" id="home">
+      <div class="hero-glow hero-glow-one" aria-hidden="true"></div>
+      <div class="hero-glow hero-glow-two" aria-hidden="true"></div>
+      <div class="container hero-layout">
+        <div class="hero-copy reveal">
+          <p class="eyebrow"><span class="status-dot"></span> Open to learning &amp; building</p>
+          <p class="hero-kicker">Flutter Developer · Computer Science Student</p>
+          <h1>Hi, I’m <span>Qurat-ul-Ain.</span><br>Building apps with purpose.</h1>
+          <p class="hero-description">Motivated BSCS student at the University of Sahiwal with a strong academic record. Passionate about mobile application development, user-focused design and practical Flutter solutions.</p>
+          <div class="hero-actions">
+            <a class="button button-primary" href="#projects">Explore my work <span aria-hidden="true">↗</span></a>
+            <a class="button button-secondary" href="#contact">Get in touch</a>
+          </div>
+          <div class="social-link">
+            <span>Find me on</span>
+            <a href="https://github.com/quratulainnadeem40" target="_blank" rel="noopener noreferrer">GitHub <span aria-hidden="true">↗</span></a>
+          </div>
+        </div>
+        <aside class="hero-aside reveal" aria-label="Profile and key information">
+          <div class="portrait-frame">
+            <div class="portrait portrait-monogram" role="img" aria-label="Qurat-ul-Ain monogram">
+              <span class="portrait-letter">Q</span>
+              <span class="portrait-role">Flutter / Dart</span>
+            </div>
+            <span class="portrait-index">DEVELOPER / 01</span>
+          </div>
+          <div class="stats-grid">
+            <div class="stat"><strong>3.79</strong><span>CGPA</span></div>
+            <div class="stat"><strong>3rd</strong><span>Semester</span></div>
+            <div class="stat"><strong>06</strong><span>Months at Innovexa</span></div>
+            <div class="stat"><strong>2029</strong><span>Graduation goal</span></div>
+          </div>
+        </aside>
+      </div>
+      <a class="scroll-cue" href="#about"><span></span> Scroll to explore</a>
+    </section>
+
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">01 / About</p>
+          <h2>A little about me</h2>
+          <p class="section-intro">Student by degree, builder by practice.</p>
+        </div>
+        <div class="card-grid about-grid">
+          <article class="content-card reveal">
+            <span class="card-label">Profile</span>
+            <h3>Flutter app developer</h3>
+            <p>A motivated and detail-oriented Computer Science student focused on building responsive, maintainable mobile applications with Flutter and Dart.</p>
+          </article>
+          <article class="content-card reveal">
+            <span class="card-label">What I value</span>
+            <h3>User-focused solutions</h3>
+            <p>I combine clean UI implementation with strong development fundamentals to create practical applications that are clear, intuitive and reliable.</p>
+          </article>
+          <article class="content-card reveal">
+            <span class="card-label">At my core</span>
+            <h3>Learn. Build. Improve.</h3>
+            <p>A strong team player and communicator who enjoys solving problems, learning quickly and improving through real-world project assignments.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="skills">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">02 / Toolkit</p>
+          <h2>Skills &amp; technologies</h2>
+          <p class="section-intro">The tools I use to turn ideas into working applications.</p>
+        </div>
+        <div class="card-grid skills-grid">
+          <article class="content-card skill-card reveal"><span class="skill-number">01</span><h3>Mobile Development</h3><div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Responsive UI</span></div></article>
+          <article class="content-card skill-card reveal"><span class="skill-number">02</span><h3>Frameworks &amp; State</h3><div class="chips"><span class="chip">GetX</span><span class="chip">Flutter Architecture</span></div></article>
+          <article class="content-card skill-card reveal"><span class="skill-number">03</span><h3>Backend &amp; Database</h3><div class="chips"><span class="chip">Firebase</span><span class="chip">Authentication</span><span class="chip">Firestore</span><span class="chip">Realtime Database</span><span class="chip">Supabase</span></div></article>
+          <article class="content-card skill-card reveal"><span class="skill-number">04</span><h3>Development Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">VS Code</span></div></article>
+        </div>
+        <div class="learning-strip reveal">
+          <div><p class="eyebrow">Core competencies</p><p class="learning-note">Building reliable applications through strong fundamentals.</p></div>
+          <div class="chips"><span class="chip">OOP</span><span class="chip">UI/UX Implementation</span><span class="chip">Debugging</span><span class="chip">Problem Solving</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">03 / Experience</p>
+          <h2>Professional experience</h2>
+          <p class="section-intro">Building practical skills through team-based development.</p>
+        </div>
+        <article class="experience-card reveal">
+          <div class="experience-marker" aria-hidden="true"><span></span></div>
+          <div class="experience-content">
+            <div class="feature-topline"><span class="eyebrow">Current · 6 Months</span><span class="status-badge">Working</span></div>
+            <h3>Flutter Developer</h3>
+            <p class="experience-company">Innovexa Technologies</p>
+            <p>Currently working with the Innovexa team, contributing to mobile application development and building practical Flutter experiences.</p>
+            <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Team Collaboration</span><span class="chip">Mobile Development</span></div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="education">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">04 / Education</p>
+          <h2>Education &amp; recognition</h2>
+        </div>
+        <div class="card-grid education-grid">
+          <article class="content-card education-card reveal">
+            <span class="card-label">2025 — 2029 · Expected</span>
+            <h3>BS Computer Science</h3>
+            <p>University of Sahiwal</p>
+            <div class="education-metrics"><span><strong>3rd</strong> Semester</span><span><strong>3.79</strong> CGPA</span></div>
+            <div class="chips"><span class="chip">Programming Fundamentals</span><span class="chip">OOP</span><span class="chip">Data Structures</span><span class="chip">Operating Systems</span></div>
+          </article>
+          <article class="content-card recognition-card reveal">
+            <span class="card-label">Highlights</span>
+            <h3>Recognition</h3>
+            <ul class="detail-list">
+              <li>College Academic Excellence — Shield</li>
+              <li>Flutter UI Design and Development Competition — Participation Certificate</li>
+              <li>Hoonhaar Scholarship</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="projects">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">05 / Selected work</p>
+          <h2>Featured projects</h2>
+          <p class="section-intro">Interactive mobile applications built with Flutter and focused on practical experiences.</p>
+        </div>
+        <div class="card-grid project-grid">
+          <article class="content-card project-card reveal">
+            <div class="project-preview preview-picker" aria-hidden="true">
+              <div class="preview-orb orb-one"></div><div class="preview-orb orb-two"></div><div class="preview-orb orb-three"></div>
+              <div class="preview-ring"><span>Q</span></div>
+            </div>
+            <div class="project-content">
+              <span class="card-label">Mobile Game · Flutter · Dart</span>
+              <h3>Finger Picker</h3>
+              <p>An interactive player-selection app that uses screen taps to select one or more players automatically, with support for different colors and team-based gameplay.</p>
+              <ul class="detail-list">
+                <li>Screen-tap-based player selection and automatic random selection.</li>
+                <li>Multiple-player support with two-player and team modes.</li>
+                <li>Distinct player and team colors with clear visual selection.</li>
+                <li>Responsive interactions and vibration/haptic feedback where supported.</li>
+              </ul>
+              <div class="project-footer">
+                <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">GetX</span></div>
+                <a class="project-link" href="https://github.com/innovexatechnologies/finger_chooser_private" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+
+          <article class="content-card project-card reveal">
+            <div class="project-preview preview-calculator" aria-hidden="true">
+              <div class="calculator-display">1,024.00</div>
+              <div class="calculator-grid"><span>sin</span><span>cos</span><span>7</span><span>8</span><span>9</span><span>4</span><span>5</span><span>6</span><span>1</span><span>2</span><span>3</span><span>=</span></div>
+            </div>
+            <div class="project-content">
+              <span class="card-label">Utility App · Flutter · Dart</span>
+              <h3>Calculator Fusion</h3>
+              <p>A versatile calculator application that brings scientific, statistical, conversion and programming tools into one clean and practical interface.</p>
+              <ul class="detail-list">
+                <li>Scientific calculations with trigonometric and advanced functions.</li>
+                <li>Statistical tools for analyzing values and calculating results.</li>
+                <li>Converters for common units and measurement types.</li>
+                <li>Programming calculator functions for developer-focused calculations.</li>
+              </ul>
+              <div class="project-footer">
+                <div class="chips"><span class="chip">Flutter</span><span class="chip">Dart</span><span class="chip">Calculator</span></div>
+                <a class="project-link" href="https://github.com/innovexatechnologies/pro-calculator-private" target="_blank" rel="noopener noreferrer">View project <span>↗</span></a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="journey">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">06 / Progress</p>
+          <h2>My learning journey</h2>
+          <p class="section-intro">A growing foundation, one skill and project at a time.</p>
+        </div>
+        <div class="timeline">
+          <article class="timeline-item reveal"><span class="timeline-year">2023</span><div><h3>Matriculation</h3><p>Completed matriculation at The Read Public Higher Secondary School, Mian Channu.</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-year">2025</span><div><h3>Intermediate &amp; BSCS</h3><p>Completed ICS and started BS Computer Science at the University of Sahiwal.</p></div></article>
+          <article class="timeline-item reveal"><span class="timeline-year">Current</span><div><h3>Flutter development</h3><p>Developing mobile applications and working with the Innovexa Technologies team.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="goals">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">07 / What’s next</p>
+          <h2>Goals &amp; direction</h2>
+          <p class="section-intro">Where I’m heading next.</p>
+        </div>
+        <div class="card-grid goals-grid">
+          <article class="content-card reveal"><span class="card-label">01</span><h3>Professional growth</h3><p>Continue growing as a Flutter developer through real-world applications and collaborative team work.</p></article>
+          <article class="content-card reveal"><span class="card-label">02</span><h3>Quality experiences</h3><p>Build responsive applications with thoughtful interfaces, strong architecture and reliable functionality.</p></article>
+          <article class="content-card reveal"><span class="card-label">03</span><h3>Opportunities</h3><p>Explore opportunities to contribute as a Flutter developer and apply mobile development skills to meaningful products.</p></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted" id="contact">
+      <div class="container">
+        <div class="section-heading reveal">
+          <p class="eyebrow">08 / Contact</p>
+          <h2>Have an idea in mind?</h2>
+          <p class="section-intro">Let’s talk about apps, ideas, or opportunities.</p>
+        </div>
+        <div class="contact-layout">
+          <article class="contact-card reveal">
+            <p class="card-label">Get in touch</p>
+            <a class="contact-item" href="mailto:quratulainnadeem95@gmail.com"><span>Email</span><strong>quratulainnadeem95@gmail.com</strong></a>
+            <a class="contact-item" href="tel:+923079092215"><span>Phone</span><strong>+92 307 9092215</strong></a>
+            <a class="contact-item" href="https://github.com/quratulainnadeem40" target="_blank" rel="noopener noreferrer"><span>GitHub</span><strong>quratulainnadeem40 ↗</strong></a>
+            <button class="text-button" type="button" id="copyEmail">Copy email address <span aria-hidden="true">↗</span></button>
+          </article>
+          <form class="contact-form reveal" id="contactForm">
+            <label for="contactName">Your name</label>
+            <input id="contactName" name="name" autocomplete="name" placeholder="Jane Smith" required>
+            <label for="contactEmail">Your email</label>
+            <input id="contactEmail" name="email" type="email" autocomplete="email" placeholder="jane@example.com" required>
+            <label for="contactMessage">Your message</label>
+            <textarea id="contactMessage" name="message" rows="5" placeholder="Tell me a little about it..." required></textarea>
+            <button class="button button-primary" type="submit">Open email app <span aria-hidden="true">↗</span></button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <a class="brand" href="#home"><span class="brand-mark">Q</span><span>Qurat-ul-Ain</span></a>
+      <p>© <span id="yr"></span> Qurat-ul-Ain · Flutter Developer</p>
+      <a class="back-to-top" href="#top">Back to top ↑</a>
+    </div>
+  </footer>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
